@@ -16,14 +16,14 @@
         "Seven Screen's Cinemas, Kilambakkam, Chennai"
       ],
       "new": [],
-      "fails": 18
+      "fails": 19
     },
     "bms": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "env_url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "known": null,
       "new": [],
-      "fails": 29
+      "fails": 30
     },
     "district18": {
       "url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-18",
@@ -37,7 +37,7 @@
         "Seven Screen's Cinemas, Kilambakkam, Chennai"
       ],
       "new": [],
-      "fails": 18
+      "fails": 19
     },
     "bms18": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261218?etCodes=*&language=english&refEventCode=ET00526306",
@@ -53,7 +53,7 @@
         "PVR: VR Chennai, Anna Nagar"
       ],
       "new": [],
-      "fails": 10
+      "fails": 11
     }
   },
   "last_heartbeat": 1795578444.921852
