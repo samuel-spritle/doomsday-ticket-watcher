@@ -14,6 +14,7 @@
         "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
         "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai",
         "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+        "PVR Grand Galada Mall, Pallavaram, Chennai",
         "PVR Grand Mall, Velachery, Chennai",
         "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
         "Seven Screen's Cinemas, Kilambakkam, Chennai"
@@ -21,7 +22,8 @@
       "new": [
         "AGS Cinemas, Maduravoyal, Chennai",
         "INOX National, Virugambakkam, Chennai",
-        "PVR Grand Mall, Velachery, Chennai"
+        "PVR Grand Mall, Velachery, Chennai",
+        "PVR Grand Galada Mall, Pallavaram, Chennai"
       ],
       "fails": 0
     },
@@ -30,7 +32,7 @@
       "env_url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "known": null,
       "new": [],
-      "fails": 31
+      "fails": 32
     },
     "district18": {
       "url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-18",
@@ -63,7 +65,7 @@
         "PVR: VR Chennai, Anna Nagar"
       ],
       "new": [],
-      "fails": 12
+      "fails": 13
     }
   },
   "last_heartbeat": 1795578444.921852
