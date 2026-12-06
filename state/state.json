@@ -8,27 +8,35 @@
       "url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-17",
       "env_url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-17",
       "known": [
+        "AGS Cinemas, Maduravoyal, Chennai",
         "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+        "INOX National, Virugambakkam, Chennai",
         "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
         "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai",
         "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+        "PVR Grand Mall, Velachery, Chennai",
         "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
         "Seven Screen's Cinemas, Kilambakkam, Chennai"
       ],
-      "new": [],
-      "fails": 19
+      "new": [
+        "AGS Cinemas, Maduravoyal, Chennai",
+        "INOX National, Virugambakkam, Chennai",
+        "PVR Grand Mall, Velachery, Chennai"
+      ],
+      "fails": 0
     },
     "bms": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "env_url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "known": null,
       "new": [],
-      "fails": 30
+      "fails": 31
     },
     "district18": {
       "url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-18",
       "env_url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-18",
       "known": [
+        "AGS Cinemas, Maduravoyal, Chennai",
         "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
         "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
         "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai",
@@ -36,8 +44,10 @@
         "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
         "Seven Screen's Cinemas, Kilambakkam, Chennai"
       ],
-      "new": [],
-      "fails": 19
+      "new": [
+        "AGS Cinemas, Maduravoyal, Chennai"
+      ],
+      "fails": 0
     },
     "bms18": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261218?etCodes=*&language=english&refEventCode=ET00526306",
@@ -53,7 +63,7 @@
         "PVR: VR Chennai, Anna Nagar"
       ],
       "new": [],
-      "fails": 11
+      "fails": 12
     }
   },
   "last_heartbeat": 1795578444.921852
