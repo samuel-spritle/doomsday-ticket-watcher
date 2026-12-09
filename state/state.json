@@ -25,14 +25,14 @@
         "PVR Grand Mall, Velachery, Chennai",
         "PVR Grand Galada Mall, Pallavaram, Chennai"
       ],
-      "fails": 6
+      "fails": 7
     },
     "bms": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "env_url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217?etCodes=*&language=english&refEventCode=ET00526306",
       "known": null,
       "new": [],
-      "fails": 38
+      "fails": 39
     },
     "district18": {
       "url": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate=2026-12-18",
@@ -49,7 +49,7 @@
       "new": [
         "AGS Cinemas, Maduravoyal, Chennai"
       ],
-      "fails": 6
+      "fails": 7
     },
     "bms18": {
       "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261218?etCodes=*&language=english&refEventCode=ET00526306",
@@ -65,7 +65,7 @@
         "PVR: VR Chennai, Anna Nagar"
       ],
       "new": [],
-      "fails": 19
+      "fails": 20
     }
   },
   "last_heartbeat": 1795578444.921852
